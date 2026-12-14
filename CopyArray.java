@@ -1,0 +1,9 @@
+import java.util.Arrays;
+public class CopyArray {
+    public static void main(String[] args) {
+        int[] src = {10, 20, 30, 40, 50};
+        int[] dest = new int[src.length];
+        for (int i = 0; i < src.length; i++) dest[i] = src[i];
+        System.out.println("Copied: " + Arrays.toString(dest));
+    }
+}
